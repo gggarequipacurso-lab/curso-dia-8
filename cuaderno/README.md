@@ -1,6 +1,6 @@
 # `cuaderno/` · La clase
 
-**Es la parte principal del día.** Aquí sigues la explicación y haces los ejercicios.
+**Es la parte principal del día.** Aquí sigues la explicación y haces los ejercicios. Al principio tienes el **recordatorio de la sesión 7**: sus ejercicios ya resueltos y explicados. Ahí no hay que completar nada, solo ejecutar y leer.
 
 | | |
 |---|---|
@@ -20,10 +20,11 @@
 3. Ejecuta las celdas **en orden**, de arriba abajo, con Mayús+Intro.
 
 ## Cómo hacer un ejercicio
-1. Lee el enunciado y mira el **dibujo**, si lo hay.
-2. Sigue el **paso a paso**: dice exactamente qué tocar.
-3. Cambia solo eso. Casi siempre son los tres puntos `...`, y nunca hay que escribir más de una línea.
-4. Ejecuta la celda y, después, la de **comprobación** que tiene debajo.
+1. Lee **la situación**: qué está pasando y para qué sirve el ejercicio.
+2. Lee **tu tarea**, en el recuadro: es lo único que tienes que hacer.
+3. Mira **qué debe salir**: así sabrás si has terminado.
+4. Sigue el **paso a paso**: dice exactamente qué tocar. Cambia solo eso. Casi siempre son los tres puntos `...`, y nunca hay que escribir más de una línea.
+5. Ejecuta la celda y, después, la de **comprobación** que tiene debajo.
 
 | Sale | Significa |
 |---|---|

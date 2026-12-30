@@ -2,7 +2,7 @@
 
 Programa **Desarrollo de Agentes de IA y Automatización Inteligente** · Caja Arequipa
 
-Hoy montamos un agente: un modelo que pide herramientas en bucle. Le damos dos memorias, le ponemos frenos y medimos lo que cuesta.
+Empezamos con un recordatorio: la práctica de herramientas de la sesión 7, resuelta. Después montamos un agente: un modelo que pide herramientas en bucle. Le damos dos memorias, le ponemos frenos y medimos lo que cuesta.
 
 ## ¿Qué parte uso?
 
@@ -81,7 +81,7 @@ Se hace en el cuaderno, con ejercicios cortos que van de menos a más. Cada uno 
 
 1. **Ejecuta y mira:** El agente recuerda de quién hablamos (4 min)
 2. **Cambia un valor:** Pregunta por otro cliente (3 min)
-3. **Cambia un valor:** Abre un caso nuevo (3 min)
+3. **Cambia un valor:** Una libreta usada y una vacía (3 min)
 4. **Completa los huecos:** Sigue en el mismo caso (4 min)
 5. **Completa los huecos:** Guarda algo en un cajón (4 min)
 6. **Escríbelo tú:** Lee el cajón desde otro caso (6 min)
