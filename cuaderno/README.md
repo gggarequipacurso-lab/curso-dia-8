@@ -19,12 +19,18 @@
 2. Arriba a la derecha elige el kernel **Curso agentes (.venv)**.
 3. Ejecuta las celdas **en orden**, de arriba abajo, con Mayús+Intro.
 
+## ¿Esto lo hago yo?
+| Si el título lleva… | ¿Lo haces? |
+|---|---|
+| 👀 **Demostración** o ninguna señal | **No.** Es explicación: ejecuta las celdas, porque los ejercicios las necesitan, y mira. No escribas nada |
+| ✍️ **Ejercicio** con número | **Sí.** Hoy son 8: del 1 al 5 en la primera práctica y del 6 al 8 en la segunda |
+| ⭐ **Opcional** A o B | Solo si has terminado los ejercicios y te sobra tiempo |
+
 ## Cómo hacer un ejercicio
-1. Lee **la situación**: qué está pasando y para qué sirve el ejercicio.
-2. Lee **tu tarea**, en el recuadro: es lo único que tienes que hacer.
-3. Mira **qué debe salir**: así sabrás si has terminado.
-4. Sigue el **paso a paso**: dice exactamente qué tocar. Cambia solo eso. Casi siempre son los tres puntos `...`, y nunca hay que escribir más de una línea.
-5. Ejecuta la celda y, después, la de **comprobación** que tiene debajo.
+1. Lee **qué tienes que hacer**, en el recuadro.
+2. En la celda, busca la marca `▼`: la línea que hay que tocar es **la de justo debajo**. Nunca es más de una.
+3. Sigue los **pasos** y ejecuta la celda.
+4. Ejecuta la celda de **comprobación** que tiene debajo y compara con «Lo tienes bien si sale».
 
 | Sale | Significa |
 |---|---|

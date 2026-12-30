@@ -77,31 +77,31 @@ code .
 ## Laboratorio 1 (25 min): agente de consultas de cliente con memoria
 **Objetivo:** Comprobar las dos memorias: la libreta de cada caso y el cajón de cada persona
 
-Se hace en el cuaderno, con ejercicios cortos que van de menos a más. Cada uno tiene su comprobación: dice ✔ o te da una pista.
+Se hace en el cuaderno. Los ejercicios con número los haces tú; cada uno dice ✔ o te da una pista.
 
-1. **Ejecuta y mira:** El agente recuerda de quién hablamos (4 min)
-2. **Cambia un valor:** Pregunta por otro cliente (3 min)
-3. **Cambia un valor:** Una libreta usada y una vacía (3 min)
-4. **Completa los huecos:** Sigue en el mismo caso (4 min)
-5. **Completa los huecos:** Guarda algo en un cajón (4 min)
-6. **Escríbelo tú:** Lee el cajón desde otro caso (6 min)
-7. **Reto opcional:** Que lo guarde el agente (5 min)
+- **Demostración:** El agente recuerda de quién hablamos (4 min). Solo se mira
+- **Ejercicio 1:** Pregunta por otro cliente (3 min)
+- **Ejercicio 2:** Una libreta usada y una vacía (3 min)
+- **Ejercicio 3:** Sigue en el mismo caso (4 min)
+- **Ejercicio 4:** Guarda algo en un cajón (4 min)
+- **Ejercicio 5:** Lee el cajón desde otro caso (6 min)
+- **Opcional A:** Que lo guarde el agente (5 min). Solo si te sobra tiempo
 
-**Entrega:** Tu cuaderno con los ejercicios 2 a 6 marcados con ✔ y commit local.
+**Entrega:** Tu cuaderno con los ejercicios 1 a 5 en ✔ y commit local.
 
 ## Laboratorio 2 (20 min): robustecer el agente y medir su coste
 **Objetivo:** Un agente que se detiene a tiempo, falla con un mensaje útil y tiene un coste conocido
 
-Se hace en el cuaderno, con ejercicios cortos que van de menos a más. Cada uno tiene su comprobación: dice ✔ o te da una pista.
+Se hace en el cuaderno. Los ejercicios con número los haces tú; cada uno dice ✔ o te da una pista.
 
-1. **Ejecuta y mira:** Tu agente con tres herramientas (3 min)
-2. **Ejecuta y mira:** Cuánto cuesta una pregunta (3 min)
-3. **Cambia un valor:** Dale pasos suficientes (3 min)
-4. **Completa los huecos:** ¿Cabe en el presupuesto? (4 min)
-5. **Escríbelo tú:** Un error que ayuda (6 min)
-6. **Reto opcional:** ¿Qué pregunta es más cara? (6 min)
+- **Demostración:** Un agente con tres herramientas (3 min). Solo se mira
+- **Demostración:** Cuánto cuesta una pregunta (3 min). Solo se mira
+- **Ejercicio 6:** Dale pasos suficientes (3 min)
+- **Ejercicio 7:** ¿Cabe en el presupuesto? (4 min)
+- **Ejercicio 8:** Un error que ayuda (6 min)
+- **Opcional B:** ¿Qué pregunta es más cara? (6 min). Solo si te sobra tiempo
 
-**Entrega:** Tu cuaderno con los ejercicios 3 a 5 en ✔, el coste de una consulta apuntado y commit local.
+**Entrega:** Tu cuaderno con los ejercicios 6 a 8 en ✔ y commit local.
 
 ## Para ampliar: los programas completos
 No hacen falta para seguir la sesión: son versiones más largas, para quien quiera ver cómo queda todo junto.
